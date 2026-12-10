@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Property3D engineering case study on blueprint interpretation, LiDAR reconstruction, and interactive house modeling.">
+  <title>Property3D | Stephen Bernard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Primary"><a class="wordmark" href="./">Stephen Bernard</a><div><a href="index.html#projects">Projects</a><a href="concepts.html">Concepts</a><a href="metrics.html">Metrics</a><a href="index.html#profile">Profile</a></div></nav></header>
+<main id="main" class="case">
+  <a class="back" href="index.html#projects">All projects</a>
+  <p class="kicker">Engineering case study</p>
+  <h1>Property3D</h1>
+  <p class="intro">An interactive house-modeling prototype that combines blueprint photos, building footprints, and LiDAR. Builders and homeowners can explore how a floor plan translates into 3D and review the evidence behind individual measurements.</p>
+  <nav class="case-links" aria-label="Case study sections"><a href="#workflow">Workflow</a><a href="#decisions">Engineering decisions</a><a href="#status">Validation status</a></nav>
+  <section id="workflow">
+    <h2>From blueprints to a 3D model</h2>
+    <ol>
+      <li><strong>Reconstruct the exterior.</strong> Use a building footprint and LiDAR to estimate roof planes, exterior geometry, and surrounding terrain.</li>
+      <li><strong>Interpret the plans.</strong> Extract candidate dimensions and labels from blueprint photos. Compare draft geometry against dimension chains, elevations, and reference photos.</li>
+      <li><strong>Review the model.</strong> Switch between 3D and blueprint views, select building components, inspect measurements, and annotate discrepancies.</li>
+    </ol>
+    <p>For example, on a hypothetical walkout house, select a window in the 3D view and compare its position and size with the elevation and floor plan. Flag a mismatch for review before treating that detail as settled.</p>
+  </section>
+  <section id="decisions">
+    <h2>Engineering decisions</h2>
+    <p>LiDAR constrains the exterior shape. Plan dimensions help constrain openings and interior features that are difficult to measure from a point cloud. The prototype preserves source references so a reviewer can trace a dimension and see where sources disagree.</p>
+  </section>
+  <section id="status">
+    <h2>Validation status</h2>
+    <p>The interactive viewer supports geometry and measurement review. Folds and camera perspective can distort photographed plans, and some roof, stair, and opening details still need review. Architectural and as-built validation are pending.</p>
+    <p><a href="https://github.com/kyyvv8yzv5-droid/engineering-portfolio/tree/main/projects/property3d">Read the GitHub project notes</a></p>
+  </section>
+</main>
+<footer>Engineering portfolio &middot; Stephen Bernard</footer>
+</body>
+</html>
