@@ -11,6 +11,7 @@ Software engineering and applied AI case studies for engineering managers, mento
 | **Picker** | [Technical README](projects/picker/README.md) | [normalize-screenshot.py](projects/picker/examples/normalize-screenshot.py) · [extract-screenshots-bulk.py](projects/picker/examples/extract-screenshots-bulk.py) · [LocalOCRService.swift](projects/picker/examples/LocalOCRService.swift) | [Architecture](diagrams/picker-1.svg) | [Flow and interactions](diagrams/picker-2.svg) | [Live case study](https://kyyvv8yzv5-droid.github.io/engineering-portfolio/picker.html) · [HTML](picker.html) |
 | **Culinary IQ** | [Technical README](projects/culinary-iq/README.md) | [pending-evidence-confirm.tsx](projects/culinary-iq/examples/pending-evidence-confirm.tsx) · [confirm-evidence-bundle.py](projects/culinary-iq/examples/confirm-evidence-bundle.py) · [assistant-messages.sql](projects/culinary-iq/examples/assistant-messages.sql) | [Architecture](diagrams/culinary-iq-1.svg) | [Flow and interactions](diagrams/culinary-iq-2.svg) | [Live case study](https://kyyvv8yzv5-droid.github.io/engineering-portfolio/culinary-iq.html) · [HTML](culinary-iq.html) |
 | **Property3D** | [Case study](projects/property3d/README.md) | — | — | — | — |
+| **SOP Workbench** | [Technical case study](projects/sop-workbench/README.md) | — | Proposed workflow in case study | — | [Website case study](https://kyyvv8yzv5-droid.github.io/engineering-portfolio/sop-workbench.html) · [HTML](sop-workbench.html) |
 
 ## How to review this portfolio
 
